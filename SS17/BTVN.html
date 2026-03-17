@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN</title>
+    <link rel="stylesheet" href="BTVN.css">
+</head>
+<body>
+    <div class="container">
+
+    <div class="header">
+        <h1>Chuẩn bị Tết Nguyên Đán</h1>
+        <p>Danh sách việc cần làm</p>
+    </div>
+    <div class="findBar">
+       <input id = "addButton"class="check-btn" placeholder = "Nhập công việc mới"></input>
+       <button class = "deleteBtn" onclick="deleteAll()">Xóa</button>
+        <button class = "addBtn"onclick="addTodo()">Thêm</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+    <div class="footer">
+        Đã lưu vào localStorage lần đầu tiên
+    </div>
+
+    <div class="footer">
+        Đã lưu vào localStorage lần đầu tiên • Refresh trang để kiểm tra
+    </div>
+
+</div>
+<script src="./BTVN.js"></script>
+</body>
+</html>

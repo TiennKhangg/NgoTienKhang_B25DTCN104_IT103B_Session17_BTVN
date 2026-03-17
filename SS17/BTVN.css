@@ -1,0 +1,137 @@
+body {
+            background: #f5f5f5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 620px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .container li {
+            list-style: none;
+            align-items: center;
+            width: 95%;
+            margin: 12px auto;
+        }
+
+        .header {
+            background: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .header p {
+            margin-top: 5px;
+            font-size: 14px;
+        }
+
+        .task-list {
+            padding: 20px;
+        }
+
+        .task {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #e8e0c8;
+            padding: 14px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border-left: 5px solid orange;
+
+        }
+
+        .check-btn {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 2px solid #444;
+            background: white;
+            cursor: pointer;
+        }
+
+        .todo-item.done .task {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .todo-item.done.task .task-name {
+            text-decoration: line-through;
+        }
+
+
+        .done .check-btn {
+            background: #4CAF50;
+            border: none;
+            color: white;
+        }
+
+        .icon {
+            margin-right: 10px;
+        }
+
+        .task-name {
+            flex: 1;
+        }
+
+        .status {
+            color: #888;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            color: #666;
+            background: #fafafa;
+        }
+
+        .findBar{
+            display: flex;
+            flex-direction: row;
+            text-align: center;
+            align-items: center;
+            background: #e8e0c8;
+            height: 70px;
+            padding-left: 30px;
+        }
+
+        .findBar input{
+            border-radius: 12px;
+            align-content: center;
+            width: 450px;
+            height: 30px;
+            
+        }
+
+        .addBtn{
+            height: 35px;
+            width: 80px;
+            border-radius: 12px ;
+            margin-left: 15px;
+            background-color: orange;
+            color: white;
+        }
+        .deleteBtn{
+            height: 35px;
+            width: 120px;
+            border-radius: 12px ;
+            margin-left: 15px;
+            background-color: rgb(255, 0, 0);
+            color: white;
+        }
